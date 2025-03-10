@@ -26,6 +26,13 @@ The Rocket Insurance website is built using a modern web stack designed for perf
 
 5. **Accessibility Focus**: Components are designed with accessibility in mind, using appropriate ARIA attributes and semantic HTML.
 
+6. **File-Based Routing**: Using Next.js App Router's file-based routing system where:
+   - `/src/app/page.tsx` serves the homepage
+   - `/src/app/[route]/page.tsx` will serve individual routes (e.g., about, contact)
+   - `/src/app/services/[service]/page.tsx` will serve nested routes for specific services
+
+7. **Public Assets**: Static assets such as images are stored in the `/public` directory and referenced directly in components.
+
 ## Design Patterns
 
 1. **Atomic Design Methodology**: 
@@ -47,6 +54,11 @@ The Rocket Insurance website is built using a modern web stack designed for perf
    - Responsive spacing
    - Adaptive layouts based on viewport size
 
+6. **Asset Management**:
+   - Testimonial images stored in `/public/testimonials/` directory
+   - Image naming convention: `[name-surname].jpg`
+   - Images referenced directly in components using relative paths
+
 ## Component Relationships
 
 1. **Layout Hierarchy**:
@@ -67,13 +79,28 @@ The Rocket Insurance website is built using a modern web stack designed for perf
    └── CTA
    ```
 
-3. **Component Dependencies**:
+3. **Route Structure**:
+   ```
+   /                       # Home page
+   ├── /about              # About page
+   ├── /contact            # Contact page with form
+   ├── /quote              # Quote request page with form
+   └── /services           # Services overview
+       ├── /commercial     # Commercial payload insurance
+       └── /scientific     # Scientific payload insurance
+   ```
+
+4. **Component Dependencies**:
    - UI components depend on Shadcn UI primitives
    - Page components depend on section components
    - Section components depend on UI components
    - UI components may depend on other UI components
 
-4. **Data Flow**:
+5. **Data Flow**:
    - Props passed down from parent to child components
    - Event handlers passed up from child to parent components
-   - Shared state managed at appropriate level of component hierarchy 
+   - Shared state managed at appropriate level of component hierarchy
+
+6. **Asset Dependencies**:
+   - Testimonials component requires images at /public/testimonials/
+   - Navigation components rely on route implementation for working links 

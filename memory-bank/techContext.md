@@ -12,7 +12,7 @@ The Rocket Insurance website is built using the following technologies:
 
 4. **Tailwind CSS 4**: A utility-first CSS framework for rapidly building custom user interfaces without writing custom CSS.
 
-5. **Shadcn UI**: A collection of reusable components built with Radix UI and Tailwind CSS, providing accessible and customizable UI elements.
+5. **Shadcn UI**: A collection of reusable components built with Radix UI and Tailwind CSS, providing accessible and customizable UI components.
 
 6. **Radix UI**: A low-level UI component library with a focus on accessibility, customization, and developer experience.
 
@@ -53,6 +53,26 @@ To set up the development environment:
    yarn start
    ```
 
+5. **Static Asset Management**:
+   ```bash
+   # Static assets should be placed in the public directory
+   # For example, testimonial images should be at:
+   /public/testimonials/emily-chen.jpg
+   /public/testimonials/michael-rodriguez.jpg
+   /public/testimonials/sarah-johnson.jpg
+   /public/testimonials/james-wilson.jpg
+   ```
+
+6. **Route Implementation**:
+   ```bash
+   # Routes are defined through file structure in src/app
+   # To add a new route, create a corresponding directory with page.tsx:
+   /src/app/about/page.tsx          # Creates /about route
+   /src/app/contact/page.tsx        # Creates /contact route
+   /src/app/services/page.tsx       # Creates /services route
+   /src/app/services/commercial/page.tsx  # Creates /services/commercial route
+   ```
+
 ## Technical Constraints
 
 1. **Browser Compatibility**: The website should support modern browsers (Chrome, Firefox, Safari, Edge) with a focus on progressive enhancement for older browsers.
@@ -64,6 +84,17 @@ To set up the development environment:
 4. **Responsive Design**: The website must provide an optimal experience across a wide range of devices, from mobile phones to large desktop screens.
 
 5. **SEO**: The website should be optimized for search engines with proper metadata, semantic HTML, and server-side rendering for critical pages.
+
+6. **Static Asset Requirements**:
+   - Image formats: Prefer WebP with JPEG fallbacks for broader compatibility
+   - Image dimensions: Testimonial avatars should be square (recommended 200x200px)
+   - Image optimization: All images should be compressed appropriately
+   - File naming: Use hyphenated lowercase names (e.g., `first-last.jpg`)
+
+7. **Routing Requirements**:
+   - All routes referenced in navigation must exist to prevent 404 errors
+   - Routes should be semantic and descriptive
+   - Route structure should be logical and intuitive
 
 ## Dependencies
 
@@ -90,4 +121,19 @@ Key dependencies used in the project:
    - eslint
    - prettier
    - typescript
-   - @types/* (type definitions) 
+   - @types/* (type definitions)
+
+## Current Technical Issues
+
+1. **404 Errors in Static Assets**:
+   - Missing testimonial images in `/public/testimonials/` directory
+   - Browser console shows 404 errors for these missing assets
+
+2. **Missing Routes**:
+   - Navigation links point to non-existent routes
+   - 404 errors for `/about`, `/services`, `/contact`, and `/quote` routes
+   - Nested routes like `/services/commercial` also missing
+
+3. **Navigation Structure**:
+   - Header and footer navigation need to be aligned with actual implemented routes
+   - Links should be updated once the routes are properly implemented 
