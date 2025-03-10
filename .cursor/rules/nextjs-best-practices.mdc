@@ -1,0 +1,15 @@
+---
+description: Best practices for Next.js applications and routing
+globs: **/*.{ts,tsx}
+alwaysApply: false
+---
+---
+name: nextjs-best-practices.mdc
+description: Best practices for Next.js applications and routing
+globs: **/*.{ts,tsx}
+---
+
+- Utilize Next.js 15's new features like the App Router for improved performance and SEO.
+- Implement server-side rendering for critical pages to enhance initial load times.
+- Use `getStaticProps` and `getStaticPaths` for pages that can be pre-rendered at build time.
+- Leverage Next.js's built-in image optimization with the `next/image` component.

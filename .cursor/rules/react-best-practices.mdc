@@ -1,0 +1,15 @@
+---
+description: Best practices for React development
+globs: **/*.{ts,tsx,js,jsx}
+alwaysApply: false
+---
+---
+name: react-best-practices.mdc
+description: Best practices for React development
+globs: **/*.{ts,tsx,js,jsx}
+---
+
+- Use functional components with hooks instead of class components.
+- Implement proper state management using Context API or external libraries like Redux.
+- Utilize memoization with `useMemo` and `useCallback` to optimize performance.
+- Follow React's new concurrent rendering model for smoother UI updates.

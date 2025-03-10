@@ -1,0 +1,15 @@
+---
+description: Best practices for styling with Tailwind CSS
+globs: **/*.{ts,tsx,css}
+alwaysApply: false
+---
+---
+name: tailwindcss-best-practices.mdc
+description: Best practices for styling with Tailwind CSS
+globs: **/*.{ts,tsx,css}
+---
+
+- Use utility-first classes for rapid development and consistent styling.
+- Create custom components using `@apply` in your CSS files.
+- Utilize responsive design utilities for mobile-first development.
+- Leverage Tailwind's dark mode support for better user experience.

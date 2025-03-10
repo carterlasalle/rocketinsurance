@@ -1,36 +1,86 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Rocket Payload Insurance
+
+A modern, responsive website for Rocket Payload Insurance, providing comprehensive insurance solutions for space-bound payloads in both commercial and scientific missions.
+
+## Project Overview
+
+Rocket Payload Insurance is a specialized insurance provider focused on mitigating the financial risks associated with space missions. This website serves as the primary platform for potential clients to learn about our services, request quotes, and contact our team of experts.
+
+## Features
+
+- Modern, responsive design built with Next.js and Tailwind CSS
+- Accessible UI components using Shadcn UI
+- Comprehensive information about space payload insurance offerings
+- Testimonials from industry leaders
+- Contact and quote request capabilities
+
+## Tech Stack
+
+- **Framework**: Next.js 14
+- **Language**: TypeScript
+- **Styling**: Tailwind CSS 4
+- **UI Components**: Shadcn UI (built on Radix UI)
+- **Package Manager**: Yarn
 
 ## Getting Started
 
-First, run the development server:
+### Prerequisites
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+- Node.js (v18.0.0 or higher)
+- Yarn (v4.0.0 or higher)
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### Installation
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/yourusername/rocketinsurance.git
+   cd rocketinsurance
+   ```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+2. Install dependencies:
+   ```bash
+   yarn install
+   ```
 
-## Learn More
+3. Start the development server:
+   ```bash
+   yarn dev
+   ```
 
-To learn more about Next.js, take a look at the following resources:
+4. Open [http://localhost:3000](http://localhost:3000) in your browser to see the result.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Project Structure
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- `src/app`: Next.js App Router pages and layouts
+- `src/components`: React components
+  - `src/components/ui`: Shadcn UI components
+  - `src/components/*.tsx`: Page-specific components
+- `src/lib`: Utility functions and shared code
+- `public`: Static assets
+- `memory-bank`: Project documentation
 
-## Deploy on Vercel
+## Available Scripts
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- `yarn dev`: Run the development server
+- `yarn build`: Build the application for production
+- `yarn start`: Start the production server
+- `yarn lint`: Run ESLint to check for code issues
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Documentation
+
+Comprehensive project documentation is available in the `memory-bank` directory:
+
+- `projectbrief.md`: Overview of the project goals and requirements
+- `productContext.md`: Detailed information about the product and its purpose
+- `systemPatterns.md`: Technical architecture and design patterns
+- `techContext.md`: Information about the technologies used
+- `activeContext.md`: Current development focus and considerations
+- `progress.md`: Project progress and known issues
+
+## License
+
+This project is licensed under the MIT License - see the LICENSE file for details.
+
+## Contact
+
+For any inquiries about this project, please contact [your-email@example.com](mailto:your-email@example.com).

@@ -1,0 +1,15 @@
+---
+description: TypeScript coding standards and type safety guidelines
+globs: **/*.{ts,tsx}
+alwaysApply: false
+---
+---
+name: typescript-best-practices.mdc
+description: TypeScript coding standards and type safety guidelines
+globs: **/*.{ts,tsx}
+---
+
+- Enable strict mode in your `tsconfig.json` for better type checking.
+- Use generics for creating reusable and type-safe components.
+- Implement type guards for runtime type checking and narrowing.
+- Utilize utility types like `Partial`, `Readonly`, and `Pick` for more flexible type definitions.
